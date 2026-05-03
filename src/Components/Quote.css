@@ -1,0 +1,69 @@
+body{
+    background-color: #f4f4f4;
+}
+
+.quote-article {
+    /* background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); */
+    /* border-radius: 12px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0px;
+    /* box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); */
+}
+
+.quote-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 630px;
+    min-width: 295px;
+    padding: 32px;
+    border-bottom: 0.1px solid rgb(176, 176, 176,0.382);
+    border-right: 0.1px solid rgb(176, 176, 176,0.182);
+    border-left: 0.1px solid rgba(176, 176, 176, 0.182);
+}
+
+.quote-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.quote-tag {
+    color: #40556a;
+    padding: 4px 0px;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.quote-content {
+    text-align: left;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.quote-content p {
+    font-size: 18px;
+    font-style: italic;
+    color: #2c3e50;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: 500;
+}
+
+.quote-author {
+    text-align: right;
+    font-size: 16px;
+    color: #34495e;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.quote-author p {
+    margin: 0;
+}
